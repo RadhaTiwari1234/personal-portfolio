@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <style>
+        * {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background:#2c097e ;
+    color: white;
+}
+#home {
+    min-height: 550px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: left;
+    background: linear-gradient(135deg, #20166b, #071225);
+}
+
+.home-text {
+    max-width: 500px;
+}
+
+.home-text p {
+    font-size: 18px;
+}
+
+.home-text h2 {
+    font-size: 45px;
+    margin: 5px 0;
+}
+
+.home-text h3 {
+    color: #9b6cff;
+}
+
+.home-image img {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #8b5cf6;
+}
+
+button {
+    background: linear-gradient(90deg, #8b5cf6, #19d3ff);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.05);
+}</style>
+</head>
+<body>
+    <section id="home">
+
+    <div class="home-text">
+        <p>Hello, I'm</p>
+
+        <h2>RADHA <span>TIWARI</span></h2>
+
+        <h3>BCA Student | Web Developer</h3>
+
+        <p>
+            I create simple and attractive web pages
+            and love exploring new technologies.
+        </p>
+
+        <button onclick="hello()">Explore My Work →</button>
+    </div>
+
+    <div class="home-image">
+        <img src="profile.jpg" alt="Profile Photo">
+    </div>
+
+</section>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <style>
+        body{
+            overflow: hidden;
+        }
+    #contact {
+        min-height: 100vh;
+        padding: 50px;
+        background: #08152b;
+        color: white;
+    }
+
+    .contact-box {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 60px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+    }
+
+    .contact-info {
+        width: 300px;
+        text-align: left;
+    }
+
+    .contact-info p {
+        margin: 20px 0;
+        color: #19d3ff;
+    }
+
+    form {
+        width: 400px;
+        max-width: 100%;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        border-radius: 8px;
+        border: 1px solid #2875bd;
+        background: #102442;
+        color: white;
+        font-family: inherit;
+        outline: none;
+    }
+
+    input:focus,
+    textarea:focus {
+        border-color: #19d3ff;
+    }
+
+    textarea {
+        height: 100px;
+        resize: vertical;
+    }
+
+    button {
+        padding: 12px 25px;
+        border: none;
+        border-radius:8}
+</style>
+</head>
+<body>
+    
+<section id="contact">
+
+    <h2>Contact <span>Me</span></h2>
+
+    <div class="contact-box">
+
+        <div class="contact-info">
+            <p>📧 yourname@gmail.com</p>
+            <p>📱 +91 XXXXX XXXXX</p>
+            <p>📍 India</p>
+        </div>
+
+        <form>
+
+            <input type="email" placeholder="Email">
+
+            <input type="number" placeholder="Phone number">
+
+            <textarea placeholder="Message"></textarea>
+
+            <button type="submit">Send Message →</button>
+
+        </form>
+
+    </div>
+
+</section>
+</body>
+</html>
